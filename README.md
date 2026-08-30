@@ -1,3 +1,5 @@
+
+
 # 📋 LiveKanban - The Native Kanban for Developers and AI
 
 A complete project management tool that lives inside your code, speaks fluently with AI, and offers optional cloud sync.
@@ -38,10 +40,9 @@ npm run install:all
 
 ### 2. Configure AI Agents (Optional)
 
-Create a `.env` file inside the `/mastra` folder:
+Create a `.env` file at the repository root:
 
 ```bash
-cd mastra
 touch .env
 ```
 
